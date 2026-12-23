@@ -16,7 +16,7 @@ A simple and interactive student listing application built using HTML, CSS, and 
 
 # Preview 
 
-![Student Search and Pagination](./student-search-pagination-preview.png)
+![Student Search and Pagination](./Search & pagination preview.png)
 
 # Technologies Used
 
