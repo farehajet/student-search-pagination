@@ -1,0 +1,140 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #eef2ff, #f5f3ff);
+    min-height: 100vh;
+    padding: 50px 20px;
+    color: #1e293b;
+}
+
+h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: #1e293b;
+}
+
+/* Search Section */
+
+#searchInput {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto 30px;
+    padding: 15px 20px;
+    font-size: 15px;
+    border: 1px solid #dbe2f0;
+    border-radius: 12px;
+    outline: none;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+#searchInput:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.12);
+}
+
+/* Student Cards */
+
+#studentList {
+    max-width: 600px;
+    margin: auto;
+}
+
+.student {
+    background: white;
+    padding: 22px 25px;
+    margin-bottom: 16px;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.04);
+    transition: 0.3s ease;
+}
+
+.student:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(99, 102, 241, 0.12);
+    border-color: #c7d2fe;
+}
+
+.student h2 {
+    text-align: left;
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #475569;
+}
+
+.student h2:last-child {
+    margin-bottom: 0;
+}
+
+/* Pagination */
+
+button {
+    padding: 12px 25px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 9px;
+    background: #4f46e5;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover:not(:disabled) {
+    background: #3730a3;
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    background: #cbd5e1;
+    color: #64748b;
+    cursor: not-allowed;
+}
+
+#pageNumber {
+    display: inline-block;
+    margin: 0 18px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+}
+
+/* Responsive Design */
+
+@media (max-width: 500px) {
+
+    body {
+        padding: 30px 15px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    .student {
+        padding: 18px;
+    }
+
+    #searchInput {
+        max-width: 100%;
+    }
+
+    button {
+        padding: 11px 17px;
+    }
+
+    #pageNumber {
+        margin: 0 8px;
+    }
+}
